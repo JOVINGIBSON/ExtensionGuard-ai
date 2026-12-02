@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+extguard.db
+uploads/*
+!uploads/.gitkeep
+models/*.joblib
+models/feature_columns.json
+models/evaluation.json
